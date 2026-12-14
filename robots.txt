@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://customerinsights.org/sitemap.xml
+Sitemap: https://www.customerinsights.org/sitemap.xml
